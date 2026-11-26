@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main() {
+    int counter = 0;
+
+    while (counter < 21) {
+        printf("Decimal: %d  |  Hex: 0x%X\n", counter, counter);
+        counter++;
+    }
+
+    return 0;
+}
